@@ -1,0 +1,38 @@
+/* Blog list, category, tag, author and post pages from the RequestDesk Blog app. */
+body:is(.blog-list, .blog-post) main > div {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: var(--spacing-small);
+}
+
+body:is(.blog-list, .blog-post) main h1 {
+  font: var(--type-display-2-font);
+  letter-spacing: var(--type-display-2-letter-spacing);
+}
+
+body:is(.blog-list, .blog-post) main h2 {
+  margin-top: 1.5em;
+  font: var(--type-display-3-font);
+  letter-spacing: var(--type-display-3-letter-spacing);
+}
+
+body:is(.blog-list, .blog-post) main p {
+  margin-block: 0.5em;
+}
+
+body.blog-post main p {
+  margin-block: 1em;
+}
+
+/* The site's link style sets its own small bold font, which shrinks a linked title. */
+body.blog-list main h2 a {
+  color: var(--color-neutral-900);
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+body.blog-post main h3 {
+  margin-top: 1em;
+  font: var(--type-headline-1-font);
+  letter-spacing: var(--type-headline-1-letter-spacing);
+}
